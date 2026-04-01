@@ -1,0 +1,89 @@
+object UserManagementFrame: TUserManagementFrame
+  Size.Width = 756.000000000000000000
+  Size.Height = 572.000000000000000000
+  Size.PlatformDefault = False
+  object Layout1: TLayout
+    Align = Client
+    Size.Width = 756.000000000000000000
+    Size.Height = 572.000000000000000000
+    Size.PlatformDefault = False
+    object UserGrid: TGrid
+      Align = Client
+      CanFocus = True
+      ClipChildren = True
+      Size.Width = 756.000000000000000000
+      Size.Height = 572.000000000000000000
+      Size.PlatformDefault = False
+      Viewport.Width = 756.000000000000000000
+      Viewport.Height = 572.000000000000000000
+      object colID: TStringColumn
+        Header = 'ID'
+        HeaderSettings.TextSettings.WordWrap = False
+      end
+      object colUsername: TStringColumn
+        Header = 'K'#228'ytt'#228'j'#228'nimi'
+        HeaderSettings.TextSettings.WordWrap = False
+      end
+      object colEmail: TStringColumn
+        Header = 'S'#228'hk'#246'posti'
+        HeaderSettings.TextSettings.WordWrap = False
+      end
+      object colRole: TStringColumn
+        Header = 'Rooli'
+        HeaderSettings.TextSettings.WordWrap = False
+      end
+      object colActive: TStringColumn
+        Header = 'Aktiivinen'
+        HeaderSettings.TextSettings.WordWrap = False
+      end
+    end
+    object btnAdd: TButton
+      Position.X = 536.000000000000000000
+      Position.Y = 32.000000000000000000
+      Text = 'Lis'#228#228
+      TextSettings.Trimming = None
+      OnClick = btnAddClick
+    end
+    object btnEdit: TButton
+      Position.X = 536.000000000000000000
+      Position.Y = 62.000000000000000000
+      Text = 'Muokkaa'
+      TextSettings.Trimming = None
+      OnClick = btnEditClick
+    end
+    object btnDelete: TButton
+      Position.X = 536.000000000000000000
+      Position.Y = 92.000000000000000000
+      Text = 'Poista'
+      TextSettings.Trimming = None
+      OnClick = btnDeleteClick
+    end
+    object btnRole: TButton
+      Position.X = 536.000000000000000000
+      Position.Y = 122.000000000000000000
+      Size.Width = 145.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      Text = 'Roolien hallinta'
+      TextSettings.Trimming = None
+      OnClick = btnRoleManagementClick
+    end
+  end
+  object RESTClient1: TRESTClient
+    Params = <>
+    SynchronizedEvents = False
+    Left = 40
+    Top = 56
+  end
+  object RESTRequest1: TRESTRequest
+    Params = <>
+    SynchronizedEvents = False
+    Left = 40
+    Top = 104
+  end
+  object RESTResponse1: TRESTResponse
+    Left = 40
+    Top = 152
+  end
+end

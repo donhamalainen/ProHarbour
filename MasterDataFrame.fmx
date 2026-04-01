@@ -1,0 +1,921 @@
+object MasterDataFrame: TMasterDataFrame
+  Size.Width = 1000.000000000000000000
+  Size.Height = 800.000000000000000000
+  Size.PlatformDefault = False
+  object firstSection: TLayout
+    Align = Top
+    Size.Width = 1000.000000000000000000
+    Size.Height = 50.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object masterDataLabel: TLabel
+      Align = Left
+      StyledSettings = [Family]
+      Margins.Left = 30.000000000000000000
+      Position.X = 30.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 18.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Master data'
+      TabOrder = 0
+    end
+  end
+  object masterDataSection: TRectangle
+    Align = Top
+    Fill.Color = xFFFCFCFC
+    Margins.Left = 5.000000000000000000
+    Margins.Top = 5.000000000000000000
+    Margins.Right = 5.000000000000000000
+    Margins.Bottom = 5.000000000000000000
+    Position.X = 5.000000000000000000
+    Position.Y = 55.000000000000000000
+    Size.Width = 990.000000000000000000
+    Size.Height = 740.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Color = xFFBCBCBC
+    XRadius = 10.000000000000000000
+    YRadius = 10.000000000000000000
+    object header: TRectangle
+      Align = Top
+      Corners = [TopLeft, TopRight]
+      Fill.Color = claWhite
+      Size.Width = 990.000000000000000000
+      Size.Height = 75.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Color = xFFBCBCBC
+      XRadius = 10.000000000000000000
+      YRadius = 10.000000000000000000
+      object leftSideLayout: TLayout
+        Align = Left
+        Size.Width = 500.000000000000000000
+        Size.Height = 75.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        object headerLabel: TLabel
+          Align = Top
+          AutoSize = True
+          StyledSettings = [Family]
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 10.000000000000000000
+          Position.X = 20.000000000000000000
+          Position.Y = 10.000000000000000000
+          Size.Width = 480.000000000000000000
+          Size.Height = 24.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 18.000000000000000000
+          TextSettings.Font.StyleExt = {00070000000000000004000000}
+          Text = 'Master data'
+          TabOrder = 1
+        end
+        object descriptionLabel: TLabel
+          Align = Top
+          AutoSize = True
+          StyledSettings = [Family]
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 5.000000000000000000
+          Position.X = 20.000000000000000000
+          Position.Y = 39.000000000000000000
+          Size.Width = 480.000000000000000000
+          Size.Height = 19.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 14.000000000000000000
+          Text = 'Asiakkaat tuotteet ja toimittajat'
+          TabOrder = 0
+        end
+      end
+      object addButton: TRectangle
+        Align = Right
+        Fill.Color = xFF00BBA7
+        Margins.Top = 20.000000000000000000
+        Margins.Right = 20.000000000000000000
+        Margins.Bottom = 20.000000000000000000
+        Position.X = 860.000000000000000000
+        Position.Y = 20.000000000000000000
+        Size.Width = 110.000000000000000000
+        Size.Height = 35.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = Resource
+        XRadius = 10.000000000000000000
+        YRadius = 10.000000000000000000
+        OnClick = addButtonClick
+        object addButtonLabel: TLabel
+          Align = Center
+          AutoSize = True
+          StyledSettings = [Family, Style]
+          Size.Width = 90.000000000000000000
+          Size.Height = 22.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          TextSettings.FontColor = claWhite
+          Text = '+  Lis'#228#228' uusi'
+          TabOrder = 0
+          object RectAnimation1: TRectAnimation
+            Duration = 0.200000002980232200
+          end
+        end
+      end
+    end
+    object customersLayout: TLayout
+      Align = Client
+      Size.Width = 990.000000000000000000
+      Size.Height = 615.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      object searchBarSection: TLayout
+        Align = Top
+        Size.Width = 990.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        object searchBarStyle: TRectangle
+          Align = Left
+          Fill.Color = xFFF8F8F8
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 7.000000000000000000
+          Margins.Bottom = 7.000000000000000000
+          Position.X = 20.000000000000000000
+          Position.Y = 7.000000000000000000
+          Size.Width = 600.000000000000000000
+          Size.Height = 36.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFBCBCBC
+          XRadius = 15.000000000000000000
+          YRadius = 15.000000000000000000
+          object searchBar: TEdit
+            Touch.InteractiveGestures = [LongTap, DoubleTap]
+            Align = Client
+            StyleLookup = 'transparentedit'
+            TabOrder = 0
+            Margins.Left = 30.000000000000000000
+            Margins.Right = 5.000000000000000000
+            Size.Width = 535.000000000000000000
+            Size.Height = 36.000000000000000000
+            Size.PlatformDefault = False
+            TextPrompt = 'Etsi asiakasta...'
+            StyledSettings = [Style, FontColor]
+          end
+          object Path1: TPath
+            Align = Left
+            Data.Path = {
+              3D00000000000000000044440000524401000000000005440000134402000000
+              0000004400001744020000000080F443AB2A1A44020000000080E74300801C44
+              020000000080DA4355D51E4402000000ABAACC4300002044020000000000BE43
+              0000204402000000ABAA9943000020440200000055D5754355B5194402000000
+              0080434300200D4402000000AB2A1143AB8A0044020000000000F0425555E243
+              020000000000F0420000BE43020000000000F042ABAA994302000000AB2A1143
+              55D575430200000000804343008043430200000055D57543AB2A114302000000
+              ABAA99430000F042020000000000BE430000F042020000005555E2430000F042
+              02000000AB8A0044AB2A11430200000000200D44008043430200000055B51944
+              55D575430200000000002044ABAA994302000000000020440000BE4302000000
+              00002044ABAACC430200000055D51E440080DA430200000000801C440080E743
+              02000000AB2A1A440080F4430200000000001744000000440200000000001344
+              0000054401000000000052440000444401000000000044440000524403000000
+              0000444400005244000000000000BE4300000C44020000000000D74300000C44
+              020000000040EC4300A007440200000000C0FD4300C0FD430200000000A00744
+              0040EC430200000000000C440000D7430200000000000C440000BE4302000000
+              00000C440000A5430200000000A0074400C08F430200000000C0FD4300807C43
+              020000000040EC4300805943020000000000D74300004843020000000000BE43
+              00004843020000000000A543000048430200000000C08F430080594302000000
+              00807C4300807C43020000000080594300C08F4302000000000048430000A543
+              02000000000048430000BE4302000000000048430000D7430200000000805943
+              0040EC430200000000807C4300C0FD430200000000C08F4300A0074402000000
+              0000A54300000C44020000000000BE4300000C44030000000000BE4300000C44}
+            HitTest = False
+            Margins.Left = 5.000000000000000000
+            Margins.Top = 5.000000000000000000
+            Margins.Bottom = 5.000000000000000000
+            Position.X = 5.000000000000000000
+            Position.Y = 5.000000000000000000
+            Size.Width = 25.000000000000000000
+            Size.Height = 26.000000000000000000
+            Size.PlatformDefault = False
+            WrapMode = Fit
+          end
+        end
+        object filterButton: TRectangle
+          Align = Right
+          Fill.Kind = None
+          Margins.Top = 7.000000000000000000
+          Margins.Right = 20.000000000000000000
+          Margins.Bottom = 7.000000000000000000
+          Position.X = 860.000000000000000000
+          Position.Y = 7.000000000000000000
+          Size.Width = 110.000000000000000000
+          Size.Height = 36.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFBCBCBC
+          XRadius = 10.000000000000000000
+          YRadius = 10.000000000000000000
+          object filterButtonLabel: TLabel
+            Align = Left
+            StyledSettings = [Family]
+            Margins.Left = 5.000000000000000000
+            Margins.Top = 1.000000000000000000
+            Margins.Bottom = 1.000000000000000000
+            Position.X = 35.000000000000000000
+            Position.Y = 1.000000000000000000
+            Size.Width = 63.000000000000000000
+            Size.Height = 34.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 16.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = 'Suodata'
+            TabOrder = 0
+          end
+          object parametersButtonIcon: TPath
+            Align = Left
+            Data.Path = {
+              3000000000000000000048430000484401000000000048430000024401000000
+              0000F04200000244010000000000F0420000DC43010000000000B4430000DC43
+              010000000000B443000002440100000000008C43000002440100000000008C43
+              0000484401000000000048430000484403000000000048430000484400000000
+              000048430000B4430100000000004843000020430100000000008C4300002043
+              0100000000008C430000B44301000000000048430000B4430300000000004843
+              0000B443000000000000B4430000B443010000000000B44300008C4301000000
+              0000DC4300008C43010000000000DC4300002043010000000000024400002043
+              010000000000024400008C43010000000000164400008C430100000000001644
+              0000B443010000000000B4430000B443030000000000B4430000B44300000000
+              0000DC4300004844010000000000DC430000DC4301000000000002440000DC43
+              010000000000024400004844010000000000DC4300004844030000000000DC43
+              000048440000000000002A44000048440100000000002A4400002A4401000000
+              0000164400002A44010000000000164400001644010000000000524400001644
+              010000000000524400002A440100000000003E4400002A440100000000003E44
+              000048440100000000002A44000048440300000000002A440000484400000000
+              00002A44000002440100000000002A44000020430100000000003E4400002043
+              0100000000003E44000002440100000000002A44000002440300000000002A44
+              00000244}
+            Fill.Color = claBlack
+            HitTest = False
+            Margins.Left = 10.000000000000000000
+            Position.X = 10.000000000000000000
+            RotationAngle = 90.000000000000000000
+            Size.Width = 20.000000000000000000
+            Size.Height = 36.000000000000000000
+            Size.PlatformDefault = False
+            Stroke.Kind = None
+            WrapMode = Fit
+          end
+        end
+      end
+      object headerSection: TRectangle
+        Align = Top
+        Fill.Color = xFFF0F0F0
+        Position.Y = 50.000000000000000000
+        Size.Width = 990.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Color = xFFBCBCBC
+        object customerHeaderLabel: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 20.000000000000000000
+          Size.Width = 250.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Asiakas'
+          TabOrder = 4
+        end
+        object contactPersonHeaderLabel: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 290.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Yhteyshenkil'#246
+          TabOrder = 3
+        end
+        object contactHeaderLabel: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 460.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Yhteystiedot'
+          TabOrder = 2
+        end
+        object statusHeaderLabel: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 630.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Tila'
+          TabOrder = 1
+        end
+        object controlsHeaderLabel: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 800.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Toiminnot'
+          TabOrder = 0
+        end
+      end
+      object customerVertScrollBox: TVertScrollBox
+        Align = Client
+        Size.Width = 990.000000000000000000
+        Size.Height = 515.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 2
+        Viewport.Width = 990.000000000000000000
+        Viewport.Height = 515.000000000000000000
+      end
+    end
+    object activeModeSection: TRectangle
+      Align = Top
+      Fill.Kind = None
+      Position.Y = 75.000000000000000000
+      Size.Width = 990.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Color = xFFBCBCBC
+      object customersButton: TLayout
+        Align = Left
+        HitTest = True
+        Size.Width = 150.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 2
+        OnClick = activeModeClick
+        object customersLabel: TLabel
+          Align = Center
+          AutoSize = True
+          StyledSettings = [Family, Style]
+          Size.Width = 75.000000000000000000
+          Size.Height = 19.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 14.000000000000000000
+          TextSettings.FontColor = xFF00BBA7
+          Text = 'Asiakkaat'
+          TabOrder = 0
+        end
+        object customerActiveLine: TLine
+          Align = Bottom
+          HitTest = False
+          LineType = Diagonal
+          Margins.Left = 10.000000000000000000
+          Margins.Right = 10.000000000000000000
+          Position.X = 10.000000000000000000
+          Position.Y = 49.000000000000000000
+          Size.Width = 130.000000000000000000
+          Size.Height = 1.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFF00BBA7
+          Stroke.Thickness = 3.000000000000000000
+        end
+      end
+      object productButton: TLayout
+        Align = Left
+        HitTest = True
+        Position.X = 150.000000000000000000
+        Size.Width = 150.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 1
+        OnClick = activeModeClick
+        object productLabel: TLabel
+          Align = Center
+          AutoSize = True
+          StyledSettings = [Family, Style]
+          Size.Width = 75.000000000000000000
+          Size.Height = 19.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 14.000000000000000000
+          Text = 'Tuotteet'
+          TabOrder = 0
+        end
+        object productActiveLine: TLine
+          Align = Bottom
+          HitTest = False
+          LineType = Diagonal
+          Margins.Left = 10.000000000000000000
+          Margins.Right = 10.000000000000000000
+          Position.X = 10.000000000000000000
+          Position.Y = 49.000000000000000000
+          Size.Width = 130.000000000000000000
+          Size.Height = 1.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFF00BBA7
+          Stroke.Thickness = 3.000000000000000000
+          Visible = False
+        end
+      end
+      object supplierButton: TLayout
+        Align = Left
+        HitTest = True
+        Position.X = 300.000000000000000000
+        Size.Width = 150.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        OnClick = activeModeClick
+        object supplierLabel: TLabel
+          Align = Center
+          AutoSize = True
+          StyledSettings = [Family, Style]
+          Size.Width = 75.000000000000000000
+          Size.Height = 19.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 14.000000000000000000
+          Text = 'Toimittajat'
+          TabOrder = 0
+        end
+        object supplierActiveLine: TLine
+          Align = Bottom
+          HitTest = False
+          LineType = Diagonal
+          Margins.Left = 10.000000000000000000
+          Margins.Right = 10.000000000000000000
+          Position.X = 10.000000000000000000
+          Position.Y = 49.000000000000000000
+          Size.Width = 130.000000000000000000
+          Size.Height = 1.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFF00BBA7
+          Stroke.Thickness = 3.000000000000000000
+          Visible = False
+        end
+      end
+    end
+    object productLayout: TLayout
+      Align = Client
+      Size.Width = 990.000000000000000000
+      Size.Height = 615.000000000000000000
+      Size.PlatformDefault = False
+      Visible = False
+      TabOrder = 3
+      object productSearchBarSection: TLayout
+        Align = Top
+        Size.Width = 990.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        object productSearchBarStyle: TRectangle
+          Align = Left
+          Fill.Color = xFFF8F8F8
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 7.000000000000000000
+          Margins.Bottom = 7.000000000000000000
+          Position.X = 20.000000000000000000
+          Position.Y = 7.000000000000000000
+          Size.Width = 600.000000000000000000
+          Size.Height = 36.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFBCBCBC
+          XRadius = 15.000000000000000000
+          YRadius = 15.000000000000000000
+          object productSearchBar: TEdit
+            Touch.InteractiveGestures = [LongTap, DoubleTap]
+            Align = Client
+            StyleLookup = 'transparentedit'
+            TabOrder = 0
+            Margins.Left = 30.000000000000000000
+            Margins.Right = 5.000000000000000000
+            Size.Width = 535.000000000000000000
+            Size.Height = 36.000000000000000000
+            Size.PlatformDefault = False
+            TextPrompt = 'Etsi tuotetta...'
+            StyledSettings = [Style, FontColor]
+          end
+          object Path2: TPath
+            Align = Left
+            Data.Path = {
+              3D00000000000000000044440000524401000000000005440000134402000000
+              0000004400001744020000000080F443AB2A1A44020000000080E74300801C44
+              020000000080DA4355D51E4402000000ABAACC4300002044020000000000BE43
+              0000204402000000ABAA9943000020440200000055D5754355B5194402000000
+              0080434300200D4402000000AB2A1143AB8A0044020000000000F0425555E243
+              020000000000F0420000BE43020000000000F042ABAA994302000000AB2A1143
+              55D575430200000000804343008043430200000055D57543AB2A114302000000
+              ABAA99430000F042020000000000BE430000F042020000005555E2430000F042
+              02000000AB8A0044AB2A11430200000000200D44008043430200000055B51944
+              55D575430200000000002044ABAA994302000000000020440000BE4302000000
+              00002044ABAACC430200000055D51E440080DA430200000000801C440080E743
+              02000000AB2A1A440080F4430200000000001744000000440200000000001344
+              0000054401000000000052440000444401000000000044440000524403000000
+              0000444400005244000000000000BE4300000C44020000000000D74300000C44
+              020000000040EC4300A007440200000000C0FD4300C0FD430200000000A00744
+              0040EC430200000000000C440000D7430200000000000C440000BE4302000000
+              00000C440000A5430200000000A0074400C08F430200000000C0FD4300807C43
+              020000000040EC4300805943020000000000D74300004843020000000000BE43
+              00004843020000000000A543000048430200000000C08F430080594302000000
+              00807C4300807C43020000000080594300C08F4302000000000048430000A543
+              02000000000048430000BE4302000000000048430000D7430200000000805943
+              0040EC430200000000807C4300C0FD430200000000C08F4300A0074402000000
+              0000A54300000C44020000000000BE4300000C44030000000000BE4300000C44}
+            HitTest = False
+            Margins.Left = 5.000000000000000000
+            Margins.Top = 5.000000000000000000
+            Margins.Bottom = 5.000000000000000000
+            Position.X = 5.000000000000000000
+            Position.Y = 5.000000000000000000
+            Size.Width = 25.000000000000000000
+            Size.Height = 26.000000000000000000
+            Size.PlatformDefault = False
+            WrapMode = Fit
+          end
+        end
+        object productFilterButton: TRectangle
+          Align = Right
+          Fill.Kind = None
+          Margins.Top = 7.000000000000000000
+          Margins.Right = 20.000000000000000000
+          Margins.Bottom = 7.000000000000000000
+          Position.X = 860.000000000000000000
+          Position.Y = 7.000000000000000000
+          Size.Width = 110.000000000000000000
+          Size.Height = 36.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFBCBCBC
+          XRadius = 10.000000000000000000
+          YRadius = 10.000000000000000000
+          object productFilterButtonLabel: TLabel
+            Align = Left
+            StyledSettings = [Family]
+            Margins.Left = 5.000000000000000000
+            Margins.Top = 1.000000000000000000
+            Margins.Bottom = 1.000000000000000000
+            Position.X = 35.000000000000000000
+            Position.Y = 1.000000000000000000
+            Size.Width = 63.000000000000000000
+            Size.Height = 34.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 16.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = 'Suodata'
+            TabOrder = 0
+          end
+          object Path3: TPath
+            Align = Left
+            Data.Path = {
+              3000000000000000000048430000484401000000000048430000024401000000
+              0000F04200000244010000000000F0420000DC43010000000000B4430000DC43
+              010000000000B443000002440100000000008C43000002440100000000008C43
+              0000484401000000000048430000484403000000000048430000484400000000
+              000048430000B4430100000000004843000020430100000000008C4300002043
+              0100000000008C430000B44301000000000048430000B4430300000000004843
+              0000B443000000000000B4430000B443010000000000B44300008C4301000000
+              0000DC4300008C43010000000000DC4300002043010000000000024400002043
+              010000000000024400008C43010000000000164400008C430100000000001644
+              0000B443010000000000B4430000B443030000000000B4430000B44300000000
+              0000DC4300004844010000000000DC430000DC4301000000000002440000DC43
+              010000000000024400004844010000000000DC4300004844030000000000DC43
+              000048440000000000002A44000048440100000000002A4400002A4401000000
+              0000164400002A44010000000000164400001644010000000000524400001644
+              010000000000524400002A440100000000003E4400002A440100000000003E44
+              000048440100000000002A44000048440300000000002A440000484400000000
+              00002A44000002440100000000002A44000020430100000000003E4400002043
+              0100000000003E44000002440100000000002A44000002440300000000002A44
+              00000244}
+            Fill.Color = claBlack
+            HitTest = False
+            Margins.Left = 10.000000000000000000
+            Position.X = 10.000000000000000000
+            RotationAngle = 90.000000000000000000
+            Size.Width = 20.000000000000000000
+            Size.Height = 36.000000000000000000
+            Size.PlatformDefault = False
+            Stroke.Kind = None
+            WrapMode = Fit
+          end
+        end
+      end
+      object headerSectionProduct: TRectangle
+        Align = Top
+        Fill.Color = xFFF0F0F0
+        Position.Y = 50.000000000000000000
+        Size.Width = 990.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Color = xFFBCBCBC
+        object productNameHeader: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 20.000000000000000000
+          Size.Width = 250.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Tuote'
+          TabOrder = 4
+        end
+        object productCategoryHeader: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 290.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Yhteyshenkil'#246
+          TabOrder = 3
+        end
+        object priceHeader: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 460.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Hinta'
+          TabOrder = 2
+        end
+        object unitHeader: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 630.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Yksikk'#246
+          TabOrder = 1
+        end
+        object productControlHeader: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 800.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Toiminnot'
+          TabOrder = 0
+        end
+      end
+      object productVertScrollBox: TVertScrollBox
+        Align = Client
+        Size.Width = 990.000000000000000000
+        Size.Height = 515.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 2
+        Viewport.Width = 990.000000000000000000
+        Viewport.Height = 515.000000000000000000
+      end
+    end
+    object supplierLayout: TLayout
+      Align = Client
+      Size.Width = 990.000000000000000000
+      Size.Height = 615.000000000000000000
+      Size.PlatformDefault = False
+      Visible = False
+      TabOrder = 2
+      object supplierSearchBarSection: TLayout
+        Align = Top
+        Size.Width = 990.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        object supplierSearchBarStyle: TRectangle
+          Align = Left
+          Fill.Color = xFFF8F8F8
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 7.000000000000000000
+          Margins.Bottom = 7.000000000000000000
+          Position.X = 20.000000000000000000
+          Position.Y = 7.000000000000000000
+          Size.Width = 600.000000000000000000
+          Size.Height = 36.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFBCBCBC
+          XRadius = 15.000000000000000000
+          YRadius = 15.000000000000000000
+          object supplierSearchBar: TEdit
+            Touch.InteractiveGestures = [LongTap, DoubleTap]
+            Align = Client
+            StyleLookup = 'transparentedit'
+            TabOrder = 0
+            Margins.Left = 30.000000000000000000
+            Margins.Right = 5.000000000000000000
+            Size.Width = 535.000000000000000000
+            Size.Height = 36.000000000000000000
+            Size.PlatformDefault = False
+            TextPrompt = 'Etsi toimittajaa...'
+            StyledSettings = [Style, FontColor]
+          end
+          object Path4: TPath
+            Align = Left
+            Data.Path = {
+              3D00000000000000000044440000524401000000000005440000134402000000
+              0000004400001744020000000080F443AB2A1A44020000000080E74300801C44
+              020000000080DA4355D51E4402000000ABAACC4300002044020000000000BE43
+              0000204402000000ABAA9943000020440200000055D5754355B5194402000000
+              0080434300200D4402000000AB2A1143AB8A0044020000000000F0425555E243
+              020000000000F0420000BE43020000000000F042ABAA994302000000AB2A1143
+              55D575430200000000804343008043430200000055D57543AB2A114302000000
+              ABAA99430000F042020000000000BE430000F042020000005555E2430000F042
+              02000000AB8A0044AB2A11430200000000200D44008043430200000055B51944
+              55D575430200000000002044ABAA994302000000000020440000BE4302000000
+              00002044ABAACC430200000055D51E440080DA430200000000801C440080E743
+              02000000AB2A1A440080F4430200000000001744000000440200000000001344
+              0000054401000000000052440000444401000000000044440000524403000000
+              0000444400005244000000000000BE4300000C44020000000000D74300000C44
+              020000000040EC4300A007440200000000C0FD4300C0FD430200000000A00744
+              0040EC430200000000000C440000D7430200000000000C440000BE4302000000
+              00000C440000A5430200000000A0074400C08F430200000000C0FD4300807C43
+              020000000040EC4300805943020000000000D74300004843020000000000BE43
+              00004843020000000000A543000048430200000000C08F430080594302000000
+              00807C4300807C43020000000080594300C08F4302000000000048430000A543
+              02000000000048430000BE4302000000000048430000D7430200000000805943
+              0040EC430200000000807C4300C0FD430200000000C08F4300A0074402000000
+              0000A54300000C44020000000000BE4300000C44030000000000BE4300000C44}
+            HitTest = False
+            Margins.Left = 5.000000000000000000
+            Margins.Top = 5.000000000000000000
+            Margins.Bottom = 5.000000000000000000
+            Position.X = 5.000000000000000000
+            Position.Y = 5.000000000000000000
+            Size.Width = 25.000000000000000000
+            Size.Height = 26.000000000000000000
+            Size.PlatformDefault = False
+            WrapMode = Fit
+          end
+        end
+        object supplierFilterButton: TRectangle
+          Align = Right
+          Fill.Kind = None
+          Margins.Top = 7.000000000000000000
+          Margins.Right = 20.000000000000000000
+          Margins.Bottom = 7.000000000000000000
+          Position.X = 860.000000000000000000
+          Position.Y = 7.000000000000000000
+          Size.Width = 110.000000000000000000
+          Size.Height = 36.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFBCBCBC
+          XRadius = 10.000000000000000000
+          YRadius = 10.000000000000000000
+          object supplierFilterButtonLabel: TLabel
+            Align = Left
+            StyledSettings = [Family]
+            Margins.Left = 5.000000000000000000
+            Margins.Top = 1.000000000000000000
+            Margins.Bottom = 1.000000000000000000
+            Position.X = 35.000000000000000000
+            Position.Y = 1.000000000000000000
+            Size.Width = 63.000000000000000000
+            Size.Height = 34.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 16.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = 'Suodata'
+            TabOrder = 0
+          end
+          object Path5: TPath
+            Align = Left
+            Data.Path = {
+              3000000000000000000048430000484401000000000048430000024401000000
+              0000F04200000244010000000000F0420000DC43010000000000B4430000DC43
+              010000000000B443000002440100000000008C43000002440100000000008C43
+              0000484401000000000048430000484403000000000048430000484400000000
+              000048430000B4430100000000004843000020430100000000008C4300002043
+              0100000000008C430000B44301000000000048430000B4430300000000004843
+              0000B443000000000000B4430000B443010000000000B44300008C4301000000
+              0000DC4300008C43010000000000DC4300002043010000000000024400002043
+              010000000000024400008C43010000000000164400008C430100000000001644
+              0000B443010000000000B4430000B443030000000000B4430000B44300000000
+              0000DC4300004844010000000000DC430000DC4301000000000002440000DC43
+              010000000000024400004844010000000000DC4300004844030000000000DC43
+              000048440000000000002A44000048440100000000002A4400002A4401000000
+              0000164400002A44010000000000164400001644010000000000524400001644
+              010000000000524400002A440100000000003E4400002A440100000000003E44
+              000048440100000000002A44000048440300000000002A440000484400000000
+              00002A44000002440100000000002A44000020430100000000003E4400002043
+              0100000000003E44000002440100000000002A44000002440300000000002A44
+              00000244}
+            Fill.Color = claBlack
+            HitTest = False
+            Margins.Left = 10.000000000000000000
+            Position.X = 10.000000000000000000
+            RotationAngle = 90.000000000000000000
+            Size.Width = 20.000000000000000000
+            Size.Height = 36.000000000000000000
+            Size.PlatformDefault = False
+            Stroke.Kind = None
+            WrapMode = Fit
+          end
+        end
+      end
+      object headerSectionSupplier: TRectangle
+        Align = Top
+        Fill.Color = xFFF0F0F0
+        Position.Y = 50.000000000000000000
+        Size.Width = 990.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Color = xFFBCBCBC
+        object supplierNameHeader: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 20.000000000000000000
+          Size.Width = 250.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Toimittaja'
+          TabOrder = 4
+        end
+        object supplierTypeHeader: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 290.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Tyyppi'
+          TabOrder = 3
+        end
+        object supplierContactHeader: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 460.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Yhteyshenkil'#246
+          TabOrder = 2
+        end
+        object supplierCountryHeader: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 630.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Maa'
+          TabOrder = 1
+        end
+        object supplierControlsHeader: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 800.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Toiminnot'
+          TabOrder = 0
+        end
+      end
+      object supplierVertScrollBox: TVertScrollBox
+        Align = Client
+        Size.Width = 990.000000000000000000
+        Size.Height = 515.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 2
+        Viewport.Width = 990.000000000000000000
+        Viewport.Height = 515.000000000000000000
+      end
+    end
+  end
+  object firstScreen_leftside_hover: TBrushObject
+    StyleName = 'firstScreen_leftside_hover'
+    Brush.Color = xFF00BBA7
+    Left = 972
+    Top = 64
+  end
+  object RESTClient1: TRESTClient
+    Params = <>
+    SynchronizedEvents = False
+    Left = 821
+    Top = 456
+  end
+  object RESTRequest1: TRESTRequest
+    Client = RESTClient1
+    Params = <>
+    SynchronizedEvents = False
+    Left = 837
+    Top = 648
+  end
+end

@@ -1,0 +1,88 @@
+object Frame5: TFrame5
+  Size.Width = 1202.000000000000000000
+  Size.Height = 818.000000000000000000
+  Size.PlatformDefault = False
+  object mainLayout: TLayout
+    Align = Client
+    Size.Width = 1202.000000000000000000
+    Size.Height = 818.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object headerSection: TLayout
+      Align = Top
+      Size.Width = 1202.000000000000000000
+      Size.Height = 60.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      object titleLabel: TLabel
+        Align = Left
+        StyledSettings = [Family]
+        Margins.Left = 20.000000000000000000
+        Position.X = 20.000000000000000000
+        Size.Width = 237.000000000000000000
+        Size.Height = 60.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+        Text = 'Roolit ja oikeudet'
+        TabOrder = 0
+      end
+      object addRoleButton: TRectangle
+        Align = Right
+        Fill.Color = xFF00BBA7
+        Margins.Top = 15.000000000000000000
+        Margins.Right = 20.000000000000000000
+        Margins.Bottom = 15.000000000000000000
+        Position.X = 1048.000000000000000000
+        Position.Y = 15.000000000000000000
+        Size.Width = 134.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+        XRadius = 10.000000000000000000
+        YRadius = 10.000000000000000000
+        OnClick = addRoleClick
+        object addRoleLabel: TLabel
+          Align = Center
+          AutoSize = True
+          Size.Width = 120.000000000000000000
+          Size.Height = 16.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          TextSettings.FontColor = claWhite
+          Text = '+ Luo rooli'
+          TabOrder = 0
+        end
+      end
+    end
+    object rolesScrollBox: TVertScrollBox
+      Align = Client
+      Size.Width = 1202.000000000000000000
+      Size.Height = 758.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      OnClick = addRoleClick
+      ShowScrollBars = False
+      Viewport.Width = 1202.000000000000000000
+      Viewport.Height = 758.000000000000000000
+    end
+  end
+  object RESTClient1: TRESTClient
+    Params = <>
+    SynchronizedEvents = False
+    Left = 120
+    Top = 132
+  end
+  object RESTRequest1: TRESTRequest
+    Client = RESTClient1
+    Params = <>
+    Response = RESTResponse1
+    SynchronizedEvents = False
+    Left = 120
+    Top = 228
+  end
+  object RESTResponse1: TRESTResponse
+    Left = 120
+    Top = 316
+  end
+end

@@ -1,0 +1,241 @@
+﻿object Frame3: TFrame3
+  Size.Width = 1090.000000000000000000
+  Size.Height = 818.000000000000000000
+  Size.PlatformDefault = False
+  object firstSection: TLayout
+    Align = Top
+    Size.Width = 1090.000000000000000000
+    Size.Height = 50.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object Yleisnäkymä: TLabel
+      Align = Left
+      StyledSettings = [Family]
+      Margins.Left = 30.000000000000000000
+      Position.X = 30.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 18.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Yleisn'#228'kym'#228
+      TabOrder = 0
+    end
+  end
+  object Rectangle1: TRectangle
+    Fill.Color = xFFFBFBFB
+    Position.X = 23.000000000000000000
+    Position.Y = 73.000000000000000000
+    Size.Width = 450.000000000000000000
+    Size.Height = 297.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Color = xFFE0E0E0
+    XRadius = 10.000000000000000000
+    YRadius = 10.000000000000000000
+    object tapahtuma: TLabel
+      Margins.Left = 70.000000000000000000
+      Position.X = 342.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 91.000000000000000000
+      Size.Height = 51.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'X tapahtumaa'
+      TabOrder = 3
+    end
+    object Toiminnot: TLabel
+      StyledSettings = [Family, FontColor]
+      Position.X = 8.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 233.000000000000000000
+      Size.Height = 51.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 16.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Viimeisimpien 24h toiminnot'
+      TabOrder = 2
+    end
+    object Layout1: TLayout
+      Position.X = 24.000000000000000000
+      Position.Y = 136.000000000000000000
+      Size.Width = 401.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 5
+      object Label4: TLabel
+        Margins.Left = 10.000000000000000000
+        Margins.Top = 10.000000000000000000
+        Position.X = 26.000000000000000000
+        Position.Y = 6.000000000000000000
+        Size.Width = 311.000000000000000000
+        Size.Height = 17.000000000000000000
+        Size.PlatformDefault = False
+        Text = 'Henkil'#246' Y lis'#228'si uuden asiakkaan'
+        TabOrder = 0
+      end
+      object Label8: TLabel
+        Margins.Left = 10.000000000000000000
+        Position.X = 26.000000000000000000
+        Position.Y = 23.000000000000000000
+        Size.Width = 275.000000000000000000
+        Size.Height = 17.000000000000000000
+        Size.PlatformDefault = False
+        Text = 'X min sitten'
+        TabOrder = 1
+        object Circle1: TCircle
+          Fill.Color = xFF1B2FD8
+          Position.X = -18.000000000000000000
+          Position.Y = -14.000000000000000000
+          Size.Width = 10.000000000000000000
+          Size.Height = 10.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Kind = None
+        end
+      end
+    end
+    object Layout2: TLayout
+      Position.X = 24.000000000000000000
+      Position.Y = 59.000000000000000000
+      Size.Width = 401.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 4
+      object Label2: TLabel
+        Margins.Left = 10.000000000000000000
+        Margins.Top = 10.000000000000000000
+        Position.X = 26.000000000000000000
+        Position.Y = 6.000000000000000000
+        Size.Width = 311.000000000000000000
+        Size.Height = 17.000000000000000000
+        Size.PlatformDefault = False
+        Text = 'Henkil'#246' X lis'#228'si uuden asiakkaan'
+        TabOrder = 0
+      end
+      object Label3: TLabel
+        Margins.Left = 10.000000000000000000
+        Position.X = 26.000000000000000000
+        Position.Y = 23.000000000000000000
+        Size.Width = 275.000000000000000000
+        Size.Height = 17.000000000000000000
+        Size.PlatformDefault = False
+        Text = 'X min sitten'
+        TabOrder = 1
+        object Circle2: TCircle
+          Fill.Color = xFF76D81B
+          Position.X = -18.000000000000000000
+          Position.Y = -14.000000000000000000
+          Size.Width = 10.000000000000000000
+          Size.Height = 10.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Kind = None
+        end
+      end
+    end
+  end
+  object Rectangle2: TRectangle
+    Fill.Color = xFFFBFBFB
+    Position.X = 537.000000000000000000
+    Position.Y = 73.000000000000000000
+    Size.Width = 450.000000000000000000
+    Size.Height = 297.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Color = xFFE0E0E0
+    XRadius = 10.000000000000000000
+    YRadius = 10.000000000000000000
+    object Label1: TLabel
+      StyledSettings = [Family, FontColor]
+      Position.X = 8.000000000000000000
+      Position.Y = 17.000000000000000000
+      Size.Width = 225.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 16.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Master data'
+      TabOrder = 1
+    end
+    object Rectangle3: TRectangle
+      Fill.Color = xFFD5F7CA
+      Position.X = 24.000000000000000000
+      Position.Y = 56.000000000000000000
+      Size.Width = 409.000000000000000000
+      Size.Height = 72.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Kind = None
+      XRadius = 10.000000000000000000
+      YRadius = 10.000000000000000000
+      object Asiakkaat: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 16.000000000000000000
+        Position.Y = 8.000000000000000000
+        TextSettings.Font.Size = 14.000000000000000000
+        Text = 'Asiakkaat'
+        TabOrder = 0
+      end
+      object luku: TLabel
+        StyledSettings = [Family, FontColor]
+        Position.X = 16.000000000000000000
+        Position.Y = 33.000000000000000000
+        TextSettings.Font.Size = 17.000000000000000000
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+        Text = '"182"'
+        TabOrder = 1
+      end
+    end
+    object Rectangle4: TRectangle
+      Fill.Color = xFFD6E0FC
+      Position.X = 24.000000000000000000
+      Position.Y = 136.000000000000000000
+      Size.Width = 409.000000000000000000
+      Size.Height = 65.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Kind = None
+      XRadius = 10.000000000000000000
+      YRadius = 10.000000000000000000
+      object tuotteet: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 16.000000000000000000
+        Position.Y = 8.000000000000000000
+        TextSettings.Font.Size = 14.000000000000000000
+        Text = 'Tuotteet'
+        TabOrder = 0
+      end
+      object Label5: TLabel
+        StyledSettings = [Family, FontColor]
+        Position.X = 16.000000000000000000
+        Position.Y = 33.000000000000000000
+        TextSettings.Font.Size = 17.000000000000000000
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+        Text = '"230"'
+        TabOrder = 1
+      end
+    end
+    object Rectangle5: TRectangle
+      Fill.Color = xFFF5F9C5
+      Position.X = 24.000000000000000000
+      Position.Y = 209.000000000000000000
+      Size.Width = 409.000000000000000000
+      Size.Height = 65.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Kind = None
+      XRadius = 10.000000000000000000
+      YRadius = 10.000000000000000000
+      object Label6: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 16.000000000000000000
+        Position.Y = 8.000000000000000000
+        TextSettings.Font.Size = 14.000000000000000000
+        Text = 'Toimittajat'
+        TabOrder = 0
+      end
+      object Label7: TLabel
+        StyledSettings = [Family, FontColor]
+        Position.X = 16.000000000000000000
+        Position.Y = 33.000000000000000000
+        TextSettings.Font.Size = 17.000000000000000000
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+        Text = '"101"'
+        TabOrder = 1
+      end
+    end
+  end
+end

@@ -1,0 +1,73 @@
+object RoleManagement: TRoleManagement
+  Size.Width = 520.000000000000000000
+  Size.Height = 395.000000000000000000
+  Size.PlatformDefault = False
+  object Layout1: TLayout
+    Position.X = 8.000000000000000000
+    Position.Y = 8.000000000000000000
+    Size.Width = 504.000000000000000000
+    Size.Height = 387.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object btnAddRole: TButton
+      Position.X = 257.000000000000000000
+      Position.Y = 24.000000000000000000
+      TabOrder = 0
+      Text = 'Lis'#228#228
+      TextSettings.Trimming = None
+      OnClick = btnAddRoleClick
+    end
+    object btnEditRole: TButton
+      Position.X = 257.000000000000000000
+      Position.Y = 54.000000000000000000
+      TabOrder = 1
+      Text = 'Muokkaa '
+      TextSettings.Trimming = None
+      OnClick = btnEditRoleClick
+    end
+    object btnDeleteRole: TButton
+      Position.X = 257.000000000000000000
+      Position.Y = 84.000000000000000000
+      TabOrder = 2
+      Text = 'Poista'
+      TextSettings.Trimming = None
+    end
+    object RoleGrid: TGrid
+      CanFocus = True
+      ClipChildren = True
+      Position.Y = 8.000000000000000000
+      Size.Width = 241.000000000000000000
+      Size.Height = 329.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 3
+      Viewport.Width = 221.000000000000000000
+      Viewport.Height = 304.000000000000000000
+      object ColRoleName: TStringColumn
+        Header = 'Rooli'
+        HeaderSettings.TextSettings.WordWrap = False
+      end
+      object ColUserCount: TStringColumn
+        Header = 'M'#228#228'r'#228
+        HeaderSettings.TextSettings.WordWrap = False
+      end
+    end
+  end
+  object RESTClient1: TRESTClient
+    Params = <>
+    SynchronizedEvents = False
+    Left = 40
+    Top = 120
+  end
+  object RESTRequest1: TRESTRequest
+    Client = RESTClient1
+    Params = <>
+    Response = RESTResponse1
+    SynchronizedEvents = False
+    Left = 40
+    Top = 200
+  end
+  object RESTResponse1: TRESTResponse
+    Left = 40
+    Top = 280
+  end
+end

@@ -1,0 +1,143 @@
+object Form5: TForm5
+  Left = 0
+  Top = 0
+  Caption = 'Lis'#195#164#195#164' uusi k'#195#164'ytt'#195#164'j'#195#164
+  ClientHeight = 334
+  ClientWidth = 400
+  Position = ScreenCenter
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  OnShow = FormShow
+  DesignerMasterStyle = 0
+  object Panel1: TLayout
+    Align = Contents
+    Size.Width = 400.000000000000000000
+    Size.Height = 334.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object lblUsername: TLabel
+      Position.X = 20.000000000000000000
+      Position.Y = 20.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 16.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'K'#195#164'ytt'#195#164'j'#195#164'nimi:'
+    end
+    object edtUsername: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 0
+      Position.X = 20.000000000000000000
+      Position.Y = 40.000000000000000000
+      Size.Width = 360.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblEmail: TLabel
+      Position.X = 20.000000000000000000
+      Position.Y = 75.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 16.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'S'#195#164'hk'#195#182'posti:'
+    end
+    object edtEmail: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 1
+      Position.X = 20.000000000000000000
+      Position.Y = 93.000000000000000000
+      Size.Width = 360.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblPassword: TLabel
+      Position.X = 20.000000000000000000
+      Position.Y = 128.000000000000000000
+      Size.Width = 80.000000000000000000
+      Size.Height = 16.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Salasana:'
+    end
+    object edtPassword: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 2
+      Password = True
+      Position.X = 20.000000000000000000
+      Position.Y = 146.000000000000000000
+      Size.Width = 360.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblRole: TLabel
+      Position.X = 20.000000000000000000
+      Position.Y = 181.000000000000000000
+      Size.Width = 50.000000000000000000
+      Size.Height = 16.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Rooli:'
+    end
+    object cmbRole: TComboBox
+      Position.X = 20.000000000000000000
+      Position.Y = 199.000000000000000000
+      Size.Width = 360.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 3
+    end
+    object btnSave: TButton
+      Position.X = 180.000000000000000000
+      Position.Y = 292.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 30.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 4
+      Text = 'Tallenna'
+      TextSettings.Trimming = None
+      OnClick = btnSaveClick
+    end
+    object btnCancel: TButton
+      Position.X = 288.000000000000000000
+      Position.Y = 292.000000000000000000
+      Size.Width = 90.000000000000000000
+      Size.Height = 30.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 5
+      Text = 'Peruuta'
+      TextSettings.Trimming = None
+      OnClick = btnCancelClick
+    end
+    object cmbActive: TComboBox
+      Position.X = 20.000000000000000000
+      Position.Y = 248.000000000000000000
+      Size.Width = 358.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 6
+    end
+    object lblActive: TLabel
+      Position.X = 20.000000000000000000
+      Position.Y = 229.000000000000000000
+      Text = 'Aktiivinen:'
+      TabOrder = 7
+    end
+  end
+  object RESTClient1: TRESTClient
+    Params = <>
+    SynchronizedEvents = False
+    Left = 52
+    Top = 75
+  end
+  object RESTRequest1: TRESTRequest
+    Client = RESTClient1
+    Params = <>
+    Response = RESTResponse1
+    SynchronizedEvents = False
+    Left = 52
+    Top = 144
+  end
+  object RESTResponse1: TRESTResponse
+    Left = 56
+    Top = 224
+  end
+end

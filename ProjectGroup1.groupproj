@@ -1,0 +1,72 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{493E19EE-4306-4C2E-A8B2-BB45A168ED6C}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="ProHarbourBusinessLayer.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ProHarbourDataLayer.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ProHarbourWebServer.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ProHarbourFMX.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="ProHarbourBusinessLayer">
+        <MSBuild Projects="ProHarbourBusinessLayer.dproj"/>
+    </Target>
+    <Target Name="ProHarbourBusinessLayer:Clean">
+        <MSBuild Projects="ProHarbourBusinessLayer.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ProHarbourBusinessLayer:Make">
+        <MSBuild Projects="ProHarbourBusinessLayer.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="ProHarbourDataLayer">
+        <MSBuild Projects="ProHarbourDataLayer.dproj"/>
+    </Target>
+    <Target Name="ProHarbourDataLayer:Clean">
+        <MSBuild Projects="ProHarbourDataLayer.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ProHarbourDataLayer:Make">
+        <MSBuild Projects="ProHarbourDataLayer.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="ProHarbourWebServer">
+        <MSBuild Projects="ProHarbourWebServer.dproj"/>
+    </Target>
+    <Target Name="ProHarbourWebServer:Clean">
+        <MSBuild Projects="ProHarbourWebServer.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ProHarbourWebServer:Make">
+        <MSBuild Projects="ProHarbourWebServer.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="ProHarbourFMX">
+        <MSBuild Projects="ProHarbourFMX.dproj"/>
+    </Target>
+    <Target Name="ProHarbourFMX:Clean">
+        <MSBuild Projects="ProHarbourFMX.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ProHarbourFMX:Make">
+        <MSBuild Projects="ProHarbourFMX.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="ProHarbourBusinessLayer;ProHarbourDataLayer;ProHarbourWebServer;ProHarbourFMX"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="ProHarbourBusinessLayer:Clean;ProHarbourDataLayer:Clean;ProHarbourWebServer:Clean;ProHarbourFMX:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="ProHarbourBusinessLayer:Make;ProHarbourDataLayer:Make;ProHarbourWebServer:Make;ProHarbourFMX:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

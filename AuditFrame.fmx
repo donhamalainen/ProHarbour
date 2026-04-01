@@ -1,0 +1,434 @@
+object Frame2: TFrame2
+  Size.Width = 1000.000000000000000000
+  Size.Height = 800.000000000000000000
+  Size.PlatformDefault = False
+  object auditSection: TRectangle
+    Align = Top
+    Fill.Color = xFFFCFCFC
+    Margins.Left = 5.000000000000000000
+    Margins.Top = 5.000000000000000000
+    Margins.Right = 5.000000000000000000
+    Margins.Bottom = 5.000000000000000000
+    Position.X = 5.000000000000000000
+    Position.Y = 55.000000000000000000
+    Size.Width = 990.000000000000000000
+    Size.Height = 740.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Color = xFFBCBCBC
+    XRadius = 10.000000000000000000
+    YRadius = 10.000000000000000000
+    object auditLayout: TLayout
+      Align = Client
+      Size.Width = 990.000000000000000000
+      Size.Height = 740.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      object searchBarSection: TLayout
+        Align = Top
+        Position.Y = 268.200012207031300000
+        Size.Width = 990.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 2
+        object searchBarStyle: TRectangle
+          Align = Left
+          Fill.Color = xFFF8F8F8
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 7.000000000000000000
+          Margins.Bottom = 7.000000000000000000
+          Position.X = 20.000000000000000000
+          Position.Y = 7.000000000000000000
+          Size.Width = 541.000000000000000000
+          Size.Height = 36.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFBCBCBC
+          XRadius = 15.000000000000000000
+          YRadius = 15.000000000000000000
+          object searchBar: TEdit
+            Touch.InteractiveGestures = [LongTap, DoubleTap]
+            Align = Client
+            StyleLookup = 'transparentedit'
+            TabOrder = 0
+            Margins.Left = 30.000000000000000000
+            Margins.Right = 5.000000000000000000
+            Size.Width = 476.000000000000000000
+            Size.Height = 36.000000000000000000
+            Size.PlatformDefault = False
+            TextPrompt = 'Hae k'#228'ytt'#228'j'#228'll'#228' tai toiminnolla...'
+            StyledSettings = [Style, FontColor]
+            OnChangeTracking = searchBarChangeTracking
+          end
+          object Path1: TPath
+            Align = Left
+            Data.Path = {
+              3D00000000000000000044440000524401000000000005440000134402000000
+              0000004400001744020000000080F443AB2A1A44020000000080E74300801C44
+              020000000080DA4355D51E4402000000ABAACC4300002044020000000000BE43
+              0000204402000000ABAA9943000020440200000055D5754355B5194402000000
+              0080434300200D4402000000AB2A1143AB8A0044020000000000F0425555E243
+              020000000000F0420000BE43020000000000F042ABAA994302000000AB2A1143
+              55D575430200000000804343008043430200000055D57543AB2A114302000000
+              ABAA99430000F042020000000000BE430000F042020000005555E2430000F042
+              02000000AB8A0044AB2A11430200000000200D44008043430200000055B51944
+              55D575430200000000002044ABAA994302000000000020440000BE4302000000
+              00002044ABAACC430200000055D51E440080DA430200000000801C440080E743
+              02000000AB2A1A440080F4430200000000001744000000440200000000001344
+              0000054401000000000052440000444401000000000044440000524403000000
+              0000444400005244000000000000BE4300000C44020000000000D74300000C44
+              020000000040EC4300A007440200000000C0FD4300C0FD430200000000A00744
+              0040EC430200000000000C440000D7430200000000000C440000BE4302000000
+              00000C440000A5430200000000A0074400C08F430200000000C0FD4300807C43
+              020000000040EC4300805943020000000000D74300004843020000000000BE43
+              00004843020000000000A543000048430200000000C08F430080594302000000
+              00807C4300807C43020000000080594300C08F4302000000000048430000A543
+              02000000000048430000BE4302000000000048430000D7430200000000805943
+              0040EC430200000000807C4300C0FD430200000000C08F4300A0074402000000
+              0000A54300000C44020000000000BE4300000C44030000000000BE4300000C44}
+            HitTest = False
+            Margins.Left = 5.000000000000000000
+            Margins.Top = 5.000000000000000000
+            Margins.Bottom = 5.000000000000000000
+            Position.X = 5.000000000000000000
+            Position.Y = 5.000000000000000000
+            Size.Width = 25.000000000000000000
+            Size.Height = 26.000000000000000000
+            Size.PlatformDefault = False
+            WrapMode = Fit
+          end
+        end
+      end
+      object headerSection: TRectangle
+        Align = Top
+        Fill.Color = xFFF0F0F0
+        Position.Y = 318.200012207031300000
+        Size.Width = 990.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Color = xFFBCBCBC
+        object timeStampLabel: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 20.000000000000000000
+          Size.Width = 220.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Aikaleima'
+          TabOrder = 5
+        end
+        object userLabel: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 260.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'K'#228'ytt'#228'j'#228
+          TabOrder = 4
+        end
+        object crudLabel: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 430.000000000000000000
+          Size.Width = 120.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Toiminto'
+          TabOrder = 3
+        end
+        object targetLabel: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 570.000000000000000000
+          Size.Width = 100.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Kohde'
+          TabOrder = 2
+        end
+        object infoLabel: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 20.000000000000000000
+          Position.X = 690.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          Text = 'Tiedot'
+          TabOrder = 1
+        end
+      end
+      object customerVertScrollBox: TVertScrollBox
+        Align = Client
+        Size.Width = 990.000000000000000000
+        Size.Height = 371.799987792968800000
+        Size.PlatformDefault = False
+        TabOrder = 3
+        Viewport.Width = 990.000000000000000000
+        Viewport.Height = 371.800000000000000000
+      end
+      object descriptionLabel: TLabel
+        Align = Top
+        AutoSize = True
+        StyledSettings = [Family]
+        Margins.Left = 20.000000000000000000
+        Margins.Top = 5.000000000000000000
+        Position.X = 20.000000000000000000
+        Position.Y = 39.000000000000000000
+        Size.Width = 970.000000000000000000
+        Size.Height = 19.200000762939450000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 14.000000000000000000
+        Text = 'Tapahtumien seuranta ja versiohistoria'
+        TabOrder = 0
+      end
+      object headerLabel: TLabel
+        Align = Top
+        AutoSize = True
+        StyledSettings = [Family]
+        Margins.Left = 20.000000000000000000
+        Margins.Top = 10.000000000000000000
+        Position.X = 20.000000000000000000
+        Position.Y = 10.000000000000000000
+        Size.Width = 970.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 18.000000000000000000
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+        Text = 'Auditointi ja Lokitus'
+        TabOrder = 1
+      end
+      object dropDownSection: TLayout
+        Align = Top
+        Position.Y = 58.200000762939450000
+        Size.Width = 990.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 4
+        object addButton: TRectangle
+          Align = Left
+          Fill.Color = xFFC7C7C7
+          Margins.Left = 20.000000000000000000
+          Position.X = 20.000000000000000000
+          Size.Width = 270.000000000000000000
+          Size.Height = 40.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Kind = None
+          XRadius = 10.000000000000000000
+          YRadius = 10.000000000000000000
+          object dropDownMenu: TComboBox
+            Align = Client
+            Items.Strings = (
+              'Kaikki tapahtumat'
+              'Luonti'
+              'Muokkaaminen'
+              'Poistaminen'
+              'Kirjautumiset')
+            ItemIndex = 0
+            Size.Width = 270.000000000000000000
+            Size.Height = 40.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 0
+            OnChange = dropDownMenuChange
+          end
+        end
+      end
+      object overViewLayout: TLayout
+        Align = Top
+        Position.Y = 98.199996948242190000
+        Size.Width = 990.000000000000000000
+        Size.Height = 170.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 6
+        object createView: TRectangle
+          Align = Left
+          Fill.Kind = None
+          Margins.Left = 20.000000000000000000
+          Position.X = 20.000000000000000000
+          Size.Width = 185.000000000000000000
+          Size.Height = 170.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFE0E0E0
+          Stroke.Thickness = 2.000000000000000000
+          XRadius = 10.000000000000000000
+          YRadius = 10.000000000000000000
+          object Label1: TLabel
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 20.000000000000000000
+            Size.Width = 165.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'Luonnit'
+            TabOrder = 1
+          end
+          object Label2: TLabel
+            Align = Top
+            StyledSettings = [Family, FontColor]
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 57.000000000000000000
+            Size.Width = 165.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 20.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = '0'
+            TabOrder = 0
+          end
+        end
+        object updateView: TRectangle
+          Align = Left
+          Fill.Kind = None
+          Margins.Left = 20.000000000000000000
+          Position.X = 225.000000000000000000
+          Size.Width = 185.000000000000000000
+          Size.Height = 170.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFE0E0E0
+          Stroke.Thickness = 2.000000000000000000
+          XRadius = 10.000000000000000000
+          YRadius = 10.000000000000000000
+          object Label3: TLabel
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 20.000000000000000000
+            Size.Width = 165.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'P'#228'ivitykset'
+            TabOrder = 1
+          end
+          object Label4: TLabel
+            Align = Top
+            StyledSettings = [Family, FontColor]
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 57.000000000000000000
+            Size.Width = 165.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 20.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = '0'
+            TabOrder = 0
+          end
+        end
+        object deletedView: TRectangle
+          Align = Left
+          Fill.Kind = None
+          Margins.Left = 20.000000000000000000
+          Position.X = 430.000000000000000000
+          Size.Width = 185.000000000000000000
+          Size.Height = 170.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFE0E0E0
+          Stroke.Thickness = 2.000000000000000000
+          XRadius = 10.000000000000000000
+          YRadius = 10.000000000000000000
+          object Label5: TLabel
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 20.000000000000000000
+            Size.Width = 165.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'Poistot'
+            TabOrder = 1
+          end
+          object Label6: TLabel
+            Align = Top
+            StyledSettings = [Family, FontColor]
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 57.000000000000000000
+            Size.Width = 165.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 20.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = '0'
+            TabOrder = 0
+          end
+        end
+        object loginView: TRectangle
+          Align = Left
+          Fill.Kind = None
+          Margins.Left = 20.000000000000000000
+          Position.X = 635.000000000000000000
+          Size.Width = 185.000000000000000000
+          Size.Height = 170.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFE0E0E0
+          Stroke.Thickness = 2.000000000000000000
+          XRadius = 10.000000000000000000
+          YRadius = 10.000000000000000000
+          object Label7: TLabel
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 20.000000000000000000
+            Size.Width = 165.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'Kirjautumiset'
+            TabOrder = 1
+          end
+          object Label8: TLabel
+            Align = Top
+            StyledSettings = [Family, FontColor]
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 57.000000000000000000
+            Size.Width = 165.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 20.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = '0'
+            TabOrder = 0
+          end
+        end
+      end
+    end
+  end
+  object firstSection: TLayout
+    Align = Top
+    Size.Width = 1000.000000000000000000
+    Size.Height = 50.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object auditLabel: TLabel
+      Align = Left
+      StyledSettings = [Family]
+      Margins.Left = 30.000000000000000000
+      Position.X = 30.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 18.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Auditointi'
+      TabOrder = 0
+    end
+  end
+end

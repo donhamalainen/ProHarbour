@@ -1,0 +1,89 @@
+object AddRoleForm: TAddRoleForm
+  Left = 0
+  Top = 0
+  Caption = 'Form3'
+  ClientHeight = 257
+  ClientWidth = 299
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  DesignerMasterStyle = 0
+  object LayoutMain: TLayout
+    Align = Contents
+    Size.Width = 299.000000000000000000
+    Size.Height = 257.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object lblRoleName: TLabel
+      Position.X = 24.000000000000000000
+      Position.Y = 32.000000000000000000
+      Size.Width = 169.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Roolin nimi ja oikeudet'
+      TabOrder = 0
+    end
+    object edtRoleName: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 1
+      Position.X = 24.000000000000000000
+      Position.Y = 57.000000000000000000
+      Size.Width = 249.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object cbOverview: TCheckBox
+      Position.X = 24.000000000000000000
+      Position.Y = 96.000000000000000000
+      TabOrder = 2
+      Text = 'Yleisn'#228'kym'#228
+    end
+    object cbUsers: TCheckBox
+      Position.X = 24.000000000000000000
+      Position.Y = 123.000000000000000000
+      TabOrder = 3
+      Text = 'K'#228'ytt'#228'j'#228'hallinta'
+    end
+    object cbMasterData: TCheckBox
+      Position.X = 24.000000000000000000
+      Position.Y = 150.000000000000000000
+      TabOrder = 4
+      Text = 'Master Data'
+    end
+    object cbParameters: TCheckBox
+      Position.X = 144.000000000000000000
+      Position.Y = 96.000000000000000000
+      TabOrder = 5
+      Text = 'Parametrit'
+    end
+    object cbAudit: TCheckBox
+      Position.X = 144.000000000000000000
+      Position.Y = 123.000000000000000000
+      TabOrder = 6
+      Text = 'Auditointi'
+    end
+    object cbSettings: TCheckBox
+      Position.X = 144.000000000000000000
+      Position.Y = 150.000000000000000000
+      TabOrder = 7
+      Text = 'Asetukset'
+    end
+    object btnSave: TButton
+      Position.X = 24.000000000000000000
+      Position.Y = 192.000000000000000000
+      TabOrder = 8
+      Text = 'Tallenna'
+      TextSettings.Trimming = None
+      OnClick = btnSaveClick
+    end
+    object btnCancel: TButton
+      Position.X = 144.000000000000000000
+      Position.Y = 192.000000000000000000
+      TabOrder = 9
+      Text = 'Peruuta'
+      TextSettings.Trimming = None
+      OnClick = btnCancelClick
+    end
+  end
+end

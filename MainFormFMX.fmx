@@ -1,0 +1,97 @@
+object Login: TLogin
+  Left = 0
+  Top = 0
+  BorderIcons = [biSystemMenu, biMinimize]
+  BorderStyle = Single
+  Caption = 'ProHarbour - Kirjautuminen'
+  ClientHeight = 500
+  ClientWidth = 500
+  Fill.Color = xFFFCFCFC
+  Fill.Kind = Solid
+  Position = ScreenCenter
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  DesignerMasterStyle = 0
+  object username_label: TLabel
+    Position.X = 202.000000000000000000
+    Position.Y = 224.000000000000000000
+    Size.Width = 89.000000000000000000
+    Size.Height = 30.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 16.000000000000000000
+    Text = 'K'#228'ytt'#228'j'#228'tunnus:'
+    TabOrder = 4
+  end
+  object password_label: TLabel
+    Position.X = 221.000000000000000000
+    Position.Y = 335.000000000000000000
+    Size.Width = 57.000000000000000000
+    Size.Height = 30.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 16.000000000000000000
+    Text = 'Salasana:'
+    TabOrder = 5
+  end
+  object username_input: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 0
+    Position.X = 170.000000000000000000
+    Position.Y = 272.000000000000000000
+    Size.Width = 160.000000000000000000
+    Size.Height = 30.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object password_input: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 1
+    Password = True
+    Position.X = 170.000000000000000000
+    Position.Y = 376.000000000000000000
+    Size.Width = 160.000000000000000000
+    Size.Height = 30.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object login_button: TButton
+    Position.X = 186.000000000000000000
+    Position.Y = 448.000000000000000000
+    Size.Width = 120.000000000000000000
+    Size.Height = 35.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 2
+    Text = 'Kirjaudu!'
+    TextSettings.Trimming = None
+    OnClick = login_buttonClick
+  end
+  object erpname: TLabel
+    StyledSettings = [Family, Style, FontColor]
+    Position.X = 128.000000000000000000
+    Position.Y = 32.000000000000000000
+    Size.Width = 245.000000000000000000
+    Size.Height = 81.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 20.000000000000000000
+    Text = 'ProHarbour ERP j'#228'rjestelm'#228
+    TabOrder = 3
+  end
+  object RESTClient1: TRESTClient
+    BaseURL = 'http://localhost:8080'
+    Params = <>
+    SynchronizedEvents = False
+    Left = 424
+    Top = 192
+  end
+  object RESTRequest1: TRESTRequest
+    Client = RESTClient1
+    Params = <>
+    Response = RESTResponse1
+    SynchronizedEvents = False
+    Left = 416
+    Top = 264
+  end
+  object RESTResponse1: TRESTResponse
+    Left = 416
+    Top = 136
+  end
+end
